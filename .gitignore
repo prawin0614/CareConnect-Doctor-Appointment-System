@@ -1,0 +1,41 @@
+
+# Local environment files; keep safe example templates.
+.env
+.env.*
+!.env.example
+
+# Dependencies and local logs.
+node_modules/
+npm-debug.log*
+*.log
+
+# Expo export/cache output.
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+
+# Android local configuration.
+frontend/android/local.properties
+
+# Android generated build files.
+frontend/android/.gradle/
+frontend/android/app/build/
+frontend/android/build/
+frontend/android/.cxx/
+
+# IDE files.
+.vscode/
+.idea/
+
+# Android debug signing key
+frontend/android/app/debug.keystore
+frontend/android/app/*.keystore
+frontend/android/app/*.jks
+
+# Kotlin temporary files
+frontend/android/.kotlin/
+*.salive
+
+# Android crash logs
+hs_err_pid*.log
+replay_pid*.log

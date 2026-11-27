@@ -1,0 +1,31 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/authController.test.js tests/loginController.test.js tests/authMiddleware.test.js tests/protectedRoutes.test.js tests/protectedApi.integration.test.js tests/roleMiddleware.test.js tests/roleTestRoutes.test.js tests/doctorModel.test.js tests/specialtyModel.test.js tests/clinicModel.test.js tests/userProfile.test.js tests/doctorProfile.test.js tests/doctorPhotoUpload.test.js tests/doctorDiscovery.test.js tests/appointmentModel.test.js tests/appointmentController.test.js tests/appointmentCancellation.test.js tests/appointmentRescheduling.test.js tests/notificationService.test.js tests/notificationController.test.js tests/notificationRoutes.test.js tests/appointmentRoutes.test.js tests/clinicCreation.test.js tests/createAdmin.test.js tests/adminDoctorVerification.test.js tests/adminAvailability.test.js tests/availabilityModel.test.js tests/availabilityApi.test.js tests/appointmentHistory.test.js tests/timezone.test.js tests/dbConfiguration.test.js tests/apiTestConfiguration.test.js tests/apiTestRunner.test.js tests/reviewModeration.test.js",
+    "test:api": "node scripts/runApiTests.js",
+    "start:api-test": "node scripts/startApiTest.js",
+    "seed:admin": "node scripts/createAdmin.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "luxon": "^3.7.2",
+    "mongodb": "^7.7.0",
+    "mongoose": "^9.11.4",
+    "multer": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1"
+  }
+}
